@@ -14,27 +14,41 @@
 </head>
 <body>
 <h1>Consist: Train Cars</h1>
-<p class="muted">Privacy Policy · Last updated November 27, 2026</p>
+<p class="muted">Privacy Policy · Last updated December 23, 2026</p>
 
-<p>Consist is an Apple Watch app that shows MBTA trains and buses near you and helps you keep track of the cars you've ridden. It does not have accounts, ads, or analytics, and the developer does not collect any of your information.</p>
+<p>Consist is an app for Apple Watch, iPhone, iPad and Mac that shows MBTA trains and buses near you and helps you keep track of the cars you've ridden. It has no ads or analytics, doesn't track you, and never asks for your name, email or phone number.</p>
 
 <h2>Location</h2>
-<p>If you allow it, Consist uses your watch's location to open the nearest station, find nearby bus stops, and tap you before your stop while you ride. Your location is used on the watch. To find nearby stations and stops, the app sends your approximate coordinates to the MBTA's public data service (api-v3.mbta.com), the same way any MBTA trip planner does. Consist does not store your location history or send it anywhere else.</p>
+<p>If you allow it, Consist uses your location to open the nearest station, find nearby bus stops, notice which train you're on, and tap you before your stop while you ride. To find nearby stations and stops, the app sends your approximate coordinates to the MBTA's public data service (api-v3.mbta.com). Consist does not store your location history or send it anywhere else.</p>
 
 <h2>Your ride log and settings</h2>
-<p>The cars you log, your stops, and your settings are saved only on your watch. They are not uploaded to the developer.</p>
+<p>The cars you log, your stops, and your settings are saved on your device. They are not uploaded unless you make a PIN.</p>
 
-<h2>MBTA API key</h2>
-<p>If you enter your own MBTA API key, it is stored on your watch and sent only to the MBTA with each data request.</p>
+<h2>Sharing between your devices with a PIN (optional, version 1.6 and later)</h2>
+<p>You can make up a 6-character PIN to keep the same ride log and settings on your devices. If you do, these are stored on Consist's server, which runs on Cloudflare:</p>
+<ul>
+  <li>Your PIN.</li>
+  <li>Your rides: car number, line, station and time.</li>
+  <li>Your app settings, such as your saved stops and theme. Your MBTA API key is not included.</li>
+  <li>The type of each device that uses the PIN, such as "iPhone".</li>
+</ul>
+<p>To stop people from guessing PINs, the server also counts recent attempts using a scrambled version of the internet address they came from.</p>
+<p>This is used only to sync your devices. It isn't sold or shared. To erase all of it, go to Settings, Personal setup, and tap "Delete PIN and shared data".</p>
+
+<h2>Rider reports (optional)</h2>
+<p>If you report something about a train car, or answer whether a report is still true, that is saved in Apple's iCloud service so other riders can see it: the car, the line, the direction and the other cars on the train, what was reported, the time, and a random ID for your device. The ID is used to stop abuse. Reports don't include your name or location.</p>
 
 <h2>Notifications</h2>
-<p>Ride alerts ("Next stop") are local notifications created on your watch. No push notification service is used.</p>
+<p>Ride alerts ("Next stop") are made on your device. If you turn on T alerts, the lines you pick are saved in Apple's iCloud service, which sends you a notification when the MBTA posts an alert for them. Turning T alerts off removes them.</p>
+
+<h2>MBTA API key</h2>
+<p>If you enter your own MBTA API key, it is stored on your device and sent only to the MBTA with each data request.</p>
 
 <h2>Third parties</h2>
-<p>Train, bus, and crowding information comes from the MBTA's public V3 API. Consist is not affiliated with or endorsed by the MBTA. The MBTA's own privacy policy applies to requests sent to its service.</p>
+<p>Train, bus and crowding information comes from the MBTA's public V3 API, and bike information comes from Bluebikes' public feed. Consist is not affiliated with or endorsed by the MBTA. The MBTA's own privacy policy applies to requests sent to its service.</p>
 
 <h2>Children</h2>
-<p>Consist does not collect personal information from anyone, including children.</p>
+<p>Consist does not ask anyone for personal information, including children.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
