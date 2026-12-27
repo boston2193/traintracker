@@ -1,0 +1,15 @@
+{
+  "kinds": [
+    {
+      "id": "turkey",
+      "title": "He lives here",
+      "what": "Turkey on the tracks",
+      "tier": "legendary",
+      "often": "never yet",
+      "match": "\\bturkeys?\\b",
+      "train": true
+    }
+  ],
+  "cards": [],
+  "hide": []
+}
