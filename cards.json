@@ -5,7 +5,7 @@
       "title": "He lives here",
       "what": "Turkey on the tracks",
       "tier": "legendary",
-      "often": "never yet",
+      "often": "first ever",
       "match": "\\bturkeys?\\b",
       "train": true
     }
