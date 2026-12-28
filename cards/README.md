@@ -12,7 +12,7 @@ Put it in `kinds`. After that the app spots it in alerts by itself.
   "title": "He lives here",
   "what": "Turkey on the tracks",
   "tier": "legendary",
-  "often": "never yet",
+  "often": "first ever",
   "match": "\\bturkeys?\\b",
   "train": true
 }
@@ -40,7 +40,7 @@ Put it in `cards`. People who follow that line get it the next time they open th
 }
 ```
 
-- `kind`: one from `kinds`, or one built into the app: car, tree, object, treewire, flood, rail, truckderail, truck, bike, duck, animal, trash, cart, balloon, uphill, overshot, sinkhole, ice, unclean, speedo, snow, parade, streak.
+- `kind`: one from `kinds`, or one built into the app: car, tree, object, treewire, trespass, flood, rail, truckderail, truck, bike, duck, animal, trash, cart, balloon, uphill, overshot, sinkhole, ice, unclean, speedo, snow, parade, streak.
 - `line`: red, orange, blue, green or mattapan.
 - Add `"everyone": true` to give it to everybody.
 
@@ -48,4 +48,4 @@ Put it in `cards`. People who follow that line get it the next time they open th
 
 Put its `id` (or a whole kind) in `hide`. Cards people already added stay with them.
 
-Never make cards for alerts where someone was hurt or in danger.
+Never make cards for alerts where someone was hurt. For a trespasser, wait until it's clear nobody was.
