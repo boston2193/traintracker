@@ -10,6 +10,16 @@
       "train": true
     }
   ],
-  "cards": [],
+  "cards": [
+    {
+      "id": "trespass-2026-12-27",
+      "kind": "trespass",
+      "line": "blue",
+      "date": "2026-12-27T17:04:00-05:00",
+      "text": "Blue Line: Delays of about 15 minutes due to reported trespasser on the tracks near Orient Heights.",
+      "place": "Orient Heights",
+      "everyone": true
+    }
+  ],
   "hide": []
 }
