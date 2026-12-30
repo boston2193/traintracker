@@ -19,8 +19,8 @@ Put it in `kinds`. After that the app spots it in alerts by itself.
 ```
 
 - `id`: letters and numbers only. Don't change it later.
-- `tier`: `rare`, `epic` or `legendary`.
-- `match`: the words to look for in the alert. `raccoon|opossum` means either one.
+- `tier`: `rare`, `epic` or `legendary`. For an uncommon card, use `"tier": "rare", "newTier": "uncommon"`: version 1.7 shows Rare, later versions show Uncommon.
+- `match`: leave it out for a card the app shouldn't hand out by itself. Otherwise, the words to look for in the alert. `raccoon|opossum` means either one.
 - `train`: `true` if the picture has a train in it. Then it needs four pictures: `card-turkey-red.png`, `-orange`, `-blue` and `-green`. If `false`, one picture: `card-turkey.png`.
 
 Pictures are 894 x 594 PNGs with a clear background.
