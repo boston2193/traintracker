@@ -8,6 +8,15 @@
       "often": "first ever",
       "match": "\\bturkeys?\\b",
       "train": true
+    },
+    {
+      "id": "breakdown",
+      "title": "Not again",
+      "what": "3 broken trains",
+      "tier": "rare",
+      "newTier": "uncommon",
+      "often": "about 1 a month",
+      "train": true
     }
   ],
   "cards": [
@@ -19,6 +28,14 @@
       "text": "Blue Line: Delays of about 15 minutes due to reported trespasser on the tracks near Orient Heights.",
       "place": "Orient Heights",
       "everyone": true
+    },
+    {
+      "id": "breakdown-2026-12-29",
+      "kind": "breakdown",
+      "line": "red",
+      "date": "2026-12-29T16:30:00-05:00",
+      "text": "Red Line: Delays of about 15 minutes due to an earlier disabled train at Kendall/MIT.",
+      "place": "Park, Davis, Kendall"
     }
   ],
   "hide": []
