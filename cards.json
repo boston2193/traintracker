@@ -17,6 +17,15 @@
       "newTier": "uncommon",
       "often": "about 1 a month",
       "train": true
+    },
+    {
+      "id": "downtree",
+      "title": "Watch your grammar",
+      "what": "A down tree",
+      "tier": "legendary",
+      "often": "first since 2019",
+      "match": "\\bdown trees?\\b",
+      "train": true
     }
   ],
   "cards": [
@@ -36,6 +45,15 @@
       "date": "2026-12-29T16:30:00-05:00",
       "text": "Red Line: Delays of about 15 minutes due to an earlier disabled train at Kendall/MIT.",
       "place": "Park, Davis, Kendall"
+    },
+    {
+      "id": "downtree-2026-12-30",
+      "kind": "downtree",
+      "line": "green",
+      "branch": "D",
+      "date": "2026-12-30T19:45:16-05:00",
+      "text": "Green Line D: Service is temporarily suspended between Fenway and Reservoir while personnel respond to a down tree between Brookline Hills and Beaconsfield. For alternate service, riders can consider the Route 60 and 51 buses.",
+      "place": "Brookline Hills"
     }
   ],
   "hide": []
